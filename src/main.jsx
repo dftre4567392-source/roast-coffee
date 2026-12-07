@@ -1,0 +1,1 @@
+import {createRoot} from 'react-dom/client';import App from './App.jsx';import NavigationProvider from './router/NavigationProvider.jsx';import './index.css';import './App.css';createRoot(document.getElementById('root')).render(<NavigationProvider><App/></NavigationProvider>);

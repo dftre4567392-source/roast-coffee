@@ -1,0 +1,2 @@
+import {services} from './content.js';
+export function calculate(quantity,id){const rate=services.find(s=>s.id===id)?.price;const n=Number(quantity);if(!Number.isInteger(n)||n<1||n>50||!rate)throw new Error('Укажите от 1 до 50 напитков');return n*rate;}

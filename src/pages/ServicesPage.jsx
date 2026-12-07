@@ -1,0 +1,1 @@
+import {Heading,Cards,Steps,FAQ,CTA} from '../components/Sections.jsx';export default function ServicesPage(){return <><Heading tag="01 / УСЛУГИ" title="Кофе на любой вкус" text="Три классических напитка."/><Cards/><section><h2>От зерна до чашки</h2><Steps/></section><FAQ/><CTA/></>}

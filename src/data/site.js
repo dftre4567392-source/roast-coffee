@@ -1,0 +1,1 @@
+export const site={name:'ROAST',nav:[['home','Главная'],['services','Меню'],['portfolio','Напитки'],['about','О кофейне'],['calculator','Калькулятор'],['contacts','Контакты']],email:'hello@roast.example'};
